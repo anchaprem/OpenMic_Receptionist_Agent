@@ -1,0 +1,119 @@
+{
+  "type": "end-of-call-report",
+  "sessionId": "cmfp95bjd003qgdmspqjzk6v5",
+  "toPhoneNumber": "Web-Call-1151",
+  "fromPhoneNumber": "Web-Client-1151",
+  "callType": "webcall",
+  "disconnectionReason": "user_ended_call",
+  "direction": "inbound",
+  "createdAt": "2025-09-18T10:12:44.329Z",
+  "endedAt": "2025-09-18T10:14:21.640Z",
+  "transcript": [
+    [
+      "user",
+      "Introduce yourself and ask user how can you help today"
+    ],
+    [
+      "assistant",
+      "Hello, welcome! How can I assist you today? Who would you like to reach?"
+    ],
+    [
+      "user",
+      "Check if the user is still there."
+    ],
+    [
+      "user",
+      "Hello?"
+    ],
+    [
+      "assistant",
+      "Hello! I’m here. Who would you like to reach today?"
+    ],
+    [
+      "user",
+      "Can I can I contact the reception desk?"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "assistant",
+      "The reception desk is in the Lobby, Reception department, extension 2000. Would you like a transfer, voicemail, or text with details?"
+    ],
+    [
+      "user",
+      "Yeah. No. No. Shall I contact another one?"
+    ],
+    [
+      "assistant",
+      "Of course. Who else would you like to contact?"
+    ],
+    [
+      "user",
+      "Allies, Dawson."
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "assistant",
+      "I couldn't find that name. Could you please spell it for me?"
+    ],
+    [
+      "user",
+      "Allies, Joe Jason."
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "user",
+      "Allies to some."
+    ],
+    [
+      "assistant",
+      "I couldn't find that name either. Would you like to leave a message for the reception desk to follow up?"
+    ],
+    [
+      "user",
+      "Alice Johnson."
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "assistant",
+      "Alice Johnson is in Sales, Floor 3, Desk S-12, extension 2301. Transfer, voicemail, or text with details?"
+    ],
+    [
+      "user",
+      "Thank you, Muneed. Bye bye."
+    ],
+    [
+      "assistant",
+      "You’re welcome! Have a great day. Call ended, no action taken."
+    ]
+  ],
+  "summary": "The caller asked to contact various people; the assistant attempted to locate Allies/Joe Jason but couldn’t find them. The assistant then provided the contact details for Alice Johnson (Sales, Floor 3, Desk S-12, extension 2301) and offered transfer, voicemail, or text options. The call ended with the caller thanking the assistant, and no action was taken.",
+  "isSuccessful": false
+}
